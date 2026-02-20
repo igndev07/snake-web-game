@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>🐍 Snake</h1>
+        <h3 id="greeting"></h3>
+
+        <div class="hud">
+            <span id="score">Score: 0</span>
+            <span id="highScore">High Score: 0</span>
+        </div>
+
+        <canvas id="gameCanvas" width="500" height="500"></canvas>
+
+        <!-- COOL START SCREEN -->
+        <div id="startScreen">
+            <h2>Enter Your Name</h2>
+            <input type="text" id="nameInput" placeholder="Your name..." />
+            <br><br>
+            <button id="startBtn">Start Game</button>
+        </div>
+
+        <!-- GAME OVER SCREEN (CENTERED) -->
+        <div id="gameOverScreen" class="hidden">
+            <h2>Game Over</h2>
+            <button id="restartBtn">Restart</button>
+        </div>
+    </div>
+
+    <!-- SCRIPT AT BOTTOM (CRITICAL) -->
+    <script src="script.js"></script>
+</body>
+</html>
